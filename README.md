@@ -57,14 +57,9 @@ cd PracticaCastoresAlmacen
 
 > El proyecto usa `spring.jpa.hibernate.ddl-auto=none`, por lo que **Hibernate no crea las tablas**; el script es obligatorio.
 
-## 3 Configurar la conexion a BD
+### 3. Configurar la conexión a la BD
 
-Editar `src/main/resources/application.properties` para colocar el usuario y contrasena del SQL Server (la url de conexion ya esta configurada)
-
-```properties
-spring.datasource.username=<usuario>
-spring.datasource.password=<contraseña>
-```
+La URL de conexión ya está configurada en `src/main/resources/application.properties` (`localhost:1433`, base `CastoresPracticaAlmacen`). El usuario y la contraseña de SQL Server **no se escriben en ese archivo**: se leen de las variables de entorno `DB_USER` y `DB_PASSWORD`, que se definen en el paso siguiente. No es necesario editar ningún archivo.
 
 ## 4 Ejecutar aplicacion
 
