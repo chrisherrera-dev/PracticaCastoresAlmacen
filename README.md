@@ -72,13 +72,19 @@ Desde la raiz del proyecto ejecutar
 
 **Windows (CMD):**
 ```cmd
+set DB_USER=<usuario>
+set DB_PASSWORD=<contraseña>
 .\mvnw.cmd spring-boot:run
 ```
 
 **Linux / macOS:**
 ```bash
+export DB_USER=<usuario>
+export DB_PASSWORD=<contraseña>
 ./mvnw spring-boot:run
 ```
+> **Importante:** es necesario definir las variables `DB_USER` y `DB_PASSWORD` en la misma consola donde se ejecuta la aplicación; de lo contrario, la aplicación no arrancará.
+
 La primera vez descargará dependencias y puede tardar unos minutos. Windows puede pedir permiso de Firewall para Java: aceptar.
 
 **Alternativa con IntelliJ:** abrir la carpeta del proyecto, esperar a que Maven descargue las dependencias, abrir la clase con `@SpringBootApplication` y presionar ▶ junto al método `main`.
