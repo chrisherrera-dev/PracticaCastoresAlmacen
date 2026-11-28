@@ -1,0 +1,22 @@
+Describe el funcionamiento general de la sentencia JOIN.
+
+	Nos permite conectar una tabla con otra, tomando los registros que cumplen la condicion de union definida con ON y de esa manera obtener un conjunto de datos con columnas de ambas tablas
+	Ejemplo "Unir Ventas con Productos por medio de IdProducto"
+
+
+¿Cuáles son los tipos de JOIN y cuál es el funcionamiento de los mismos?
+
+	Inner Join 	= trae solo los registros que cumplen con la condición de union
+	Lef join 	= trae todos los registros de la izquierda hagan match o no y del lado derecho es NULL si no hay coincidencias
+	Right Join 	= trae todos los registros de la derecha hagan match o no y del lado izquierdo es NULL si no hay coincidencias
+	Full Join 	= Trae todos los registros de ambos lados, sin importar la coincidencia
+	Cross Join	= lo que hace es emparejar los registros de la tabla A con todos los registros de la tabla B, de tal manera que genera todas las combinaciones posibles 
+
+¿Cuál el funcionamiento general de los TRIGGER y qué propósito tienen?
+	
+	ejecutar código de manera automática en respuesta a algún evento (insert, update, delete) sobre alguna tabla, nos permite delimitar si una accion debe pasar o no con base
+	a lo que resulte del trigger, usando un rollbak tirar los cambios si alguna regla de negocio no paso en el trigger
+
+¿Qué es y para qué sirve un STORED PROCEDURE?
+	
+	Es un conjunto de instrucciones SQL que se guardan en la BD, pueden recibir parámetros, modificar datos (insert, update, delete), usar transacciones, etc, es bastante util ya que nos permite asignarle 	permisos de ejecución, para que no cualquiera pueda ejecutarla, además de ayudar con SQL injection si se usan parámetros
