@@ -89,6 +89,12 @@ La primera vez descargará dependencias y puede tardar unos minutos. Windows pue
 
 **Alternativa con IntelliJ:** abrir la carpeta del proyecto, esperar a que Maven descargue las dependencias, abrir la clase con `@SpringBootApplication` y presionar ▶ junto al método `main`.
 
+> **Importante:** es necesario definir las variables `DB_USER` y `DB_PASSWORD`; de lo contrario, la aplicación no arrancará. En consola se definen en la misma ventana donde se ejecuta la app; en IntelliJ, en `Run > Edit Configurations > Environment variables`.
+
+**Alternativa con IntelliJ:** abrir la carpeta del proyecto, esperar a que Maven descargue las dependencias y abrir la clase con `@SpringBootApplication`. Antes de ejecutar, ir a `Run > Edit Configurations > Modify options > Environment variables`
+y escribir `DB_USER=<usuario>;DB_PASSWORD=<contraseña>`. presionar apply y ok. Luego presionar ▶ junto al método `main`.
+
+
 ## 5 Verificar que funciona
 
 Abrir en el navegador: **http://localhost:8080/inicioSesion** y se vera la pantalla para iniciar Sesion (con algunos de los usuarios de prueba)
