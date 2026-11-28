@@ -1,9 +1,9 @@
 # PracticaCastoresAlmacen
 Resolucion de problematica de Almacen 
 
-## IDEs Utilizado
+## IDEs Utilizados
 * IntelliJ IDEA
-* SQl Server Managment Studio 22
+* SQL Server Managment Studio 22
 
 ## Versiones de lenguajes
 * Java 17
